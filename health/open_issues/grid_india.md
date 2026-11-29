@@ -1,4 +1,4 @@
-The daily pipeline skipped `grid_india` on 2026-11-27.
+The daily pipeline skipped `grid_india` on 2026-11-29.
 
 - State: `failed`
 - Newest value: 2026-10-26
