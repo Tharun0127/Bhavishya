@@ -32,3 +32,4 @@ run_date,path,sha256,n_rows,models,created_at_utc
 2026-11-26,forecasts/2026-11-26/forecasts.parquet,e683130c2354bbccdf219f816cfee6c575744f800619f0e1499afa4670badf63,3920,auto_arima;auto_ets;chronos2;lightgbm;moirai2;seasonal_naive;timesfm2_5,2026-11-26T15:50:15.295669+00:00
 2026-11-27,forecasts/2026-11-27/forecasts.parquet,f5f65aaa05832c6ebbf61fc9d7790a7c50eab9e225da52c2370ab820c2639d53,3920,auto_arima;auto_ets;chronos2;lightgbm;moirai2;seasonal_naive;timesfm2_5,2026-11-27T15:38:20.721633+00:00
 2026-11-29,forecasts/2026-11-29/forecasts.parquet,4d50cc660e09451393e08683a265ab726c34bd8ec63dff7aeec75fa91921fe5f,3920,auto_arima;auto_ets;chronos2;lightgbm;moirai2;seasonal_naive;timesfm2_5,2026-11-29T14:36:13.505331+00:00
+2026-11-30,forecasts/2026-11-30/forecasts.parquet,a52f2d63d4d54099a3a5c9ff031d764e19afe70e47617f5e696ab2711028ab44,3920,auto_arima;auto_ets;chronos2;lightgbm;moirai2;seasonal_naive;timesfm2_5,2026-11-30T17:29:14.768689+00:00
